@@ -2,16 +2,16 @@
 
 ## [[✨ 프로젝트 소개|Home]]
 
-- [[💡 사용 설명서|사용 설명서]]
+- [[💡 사용 설명서|💡-사용-설명서]]
 - [[🗂 기술 스택|🗂-기술-스택]]
 - [[📜 협업 가이드|📜-협업-가이드]]
 
 ## 💾 개발 기록
 
-- [API 스펙](https://quiettcoding.notion.site/API-7c7ec9d9312d40d4bcbb8e3e83ae17a3)
-- [ERD 정보](https://github.com/DoDreamTeam/Backend/wiki/ERD-%EC%A0%95%EB%B3%B4)
+- [API 스펙](https://example.com)
+- [ERD 정보](https://example.com)
 
-## [💻 개발 블로그](https://github.com/DoDreamTeam/Backend/wiki/%F0%9F%92%BB-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)
+## [💻 개발 블로그](https://github.com/moodbook-space/moodbook-backend/wiki)
 
 <details>
 <summary>1주차 Tech Post</summary>
