@@ -13,6 +13,7 @@
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [[⚙️ 적용 기술|⚙️-적용-기술]]
 - [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
+- [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 
 ## 💻 [개발 블로그](https://github.com/moodbook-space/moodbook-backend/wiki/%F0%9F%92%BB-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)
 
