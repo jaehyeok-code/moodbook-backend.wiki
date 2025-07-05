@@ -6,15 +6,15 @@
 
 ## 개발 절차 (예시)
 ```
-github issue 생성하기 
-→ feature/login branch 생성 
-→ 로그인 기능 코드 추가 
-→ add, commit
-→ feature/login push 
-→ pr 생성 
-→ 코드 리뷰, 충돌 검사 
-→ dev로 merge
-→ feature/login 삭제
+1. Github issue 생성하기 
+2. feature/login branch 생성 
+3. 로그인 기능 코드 추가 
+4. 관련 내용 커밋 메세지 작성(add, commit)
+5. feature/login push 
+6. pr 생성 
+7. 코드 리뷰, 충돌 검사 
+8. dev로 merge
+9. feature/login 삭제
 ```
 
 ## 코드 스타일
