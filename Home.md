@@ -1,15 +1,13 @@
 
-# MoodBook은 어떤 서비스인가요?
+## MoodBook은 어떤 서비스인가요?
 
 - `MoodBook`은 사용자의 감정, 상황, 독서 취향을 기반으로 맞춤형 책을 추천하고 검색할 수 있는 감정 기반 콘텐츠 검색 플랫폼입니다.
 - 사용자는 감정 기반 검색을 바탕으로 슬픔, 위로, 설렘, 분노 등의 감정을 직접 선택해 그에 맞는 도서를 추천받을 수 있습니다.
 - 감정 외에도 장르, 분량, 독서 시간 등 다중 조건 검색 기능을 제공하며 사용자 리뷰/댓글을 통해 서로의 감성을 공유합니다.
 
-> `MoodBook` 기능에 대한 자세한 설명은 [사용 설명서](#) 문서를 확인해주세요.*
+> `MoodBook` 기능에 대한 자세한 설명은 [사용 설명서](https://github.com/moodbook-space/moodbook-backend/wiki/%F0%9F%92%A1-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C) 문서를 확인해주세요.
 
----
-
-# 📘 MoodBook 팀원
+<br/>
 
 ## 👥 MoodBook 팀원 소개
 
@@ -22,19 +20,18 @@
 | ⚙️ 김동현 | [Kimdonghyeon6306](https://github.com/Kimdonghyeon6306) | IntelliJ Ultimate로 무장한 실험 정신 충만 개발자. 🧪<br>“AI 관련 기술은 저에게 맡겨주십시오!” |
 | 🐸 정호종 | [LteFroggy](https://github.com/LteFroggy) | 디버깅 중 발견한 철학을 공유하는 생각 많은 개발자. 🧘‍♂️<br>“console.log는 나의 무기다.” |
 
+<br/>
 
-# 프로젝트는 어떻게 진행했나요?
+## 프로젝트는 어떻게 진행했나요?
 
 - 프로젝트 전체 과정을 `GitHub` 내에서 관리하려고 노력했어요.
-
   - 백로그 등록 → Issue 등록 → Pull Request → CI/CD 동작 → 배포 완료 과정을 따랐어요.
-  - 🔗 [MoodBook Github](https://github.com/moodbook-space), [MoodBook GitHub Wiki](https://github.com/moodbook-space/moodbook-backend/wiki), [MoodBook GitHub Projects](https://github.com/orgs/moodbook-space/projects)
+  - 🔗 [MoodBook Github](https://github.com/orgs/moodbook-space/repositories), [MoodBook GitHub Wiki](https://github.com/moodbook-space/moodbook-backend/wiki), [MoodBook GitHub Projects](https://github.com/orgs/moodbook-space/projects/6/views/7)
 
 - 효율적인 협업을 위해 컨벤션을 정했어요.
-
   - 그라운드 룰, 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 등 최대한 자세히 규칙을 정했어요.
-  - 🔗 [커밋, 이슈, PR 컨벤션](https://github.com/moodbook-space/moodbook-backend/wiki/Commit-Convention-%26-Issue-%26-PR-Guide)
+  - 🔗 [커밋, 이슈, PR 컨벤션](https://github.com/moodbook-space/moodbook-backend/wiki/%F0%9F%93%9C-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 - 주간 스프린트별로 해당 기간에 겪은 어려움을 기록했다가 문서로 작성했어요.  
-  MoodBook의 개발이력, 개발자취인 🔗 [개발 블로그](https://github.com/moodbook-space/moodbook-backend/wiki/Development-Log)에서 확인 가능해요.
+  MoodBook의 개발이력, 개발자취인 🔗 [개발 블로그](https://github.com/moodbook-space/moodbook-backend/wiki/%F0%9F%92%BB-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)에서 확인 가능해요.
 
