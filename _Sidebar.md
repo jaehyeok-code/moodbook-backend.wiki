@@ -8,10 +8,10 @@
 
 ## 💾 개발 기록
 
-- [API 스펙](https://example.com)
-- [ERD 정보](https://example.com)
-- [적용 기술](https://example.com)
-- [개발 환경 구성](https://example.com)
+- [[📑 API 명세서|📑-API-명세서]]
+- [📚 ERD 정보|📚-ERD-정보]
+- [⚙️ 적용 기술|⚙️-적용-기술]
+- [🔨 개발 환경 구성|🔨-개발-환경-구성]
 
 ## 💻 개발 블로그
 
