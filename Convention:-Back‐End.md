@@ -19,7 +19,7 @@
 
 ## 코드 스타일
 
-[인텔리제이 코딩 컨벤션 설정](https://055055.tistory.com/97)
+[인텔리제이 코딩 컨벤션 설정 - Google Style](https://055055.tistory.com/97)
 
 ## 엔티티 작성 규칙
 
