@@ -13,6 +13,8 @@
 - [적용 기술](https://example.com)
 - [개발 환경 구성](https://example.com)
 
+## 💻 개발 블로그
+
 <details>
 <summary>1주차 Tech Post</summary>
 <div markdown="1">
