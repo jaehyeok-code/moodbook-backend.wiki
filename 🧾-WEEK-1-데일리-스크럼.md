@@ -118,6 +118,3 @@ https://github.com/orgs/moodbook-space/repositories
 ## 공용 화이트보드 - Excaildraw
 
 https://excalidraw.com/#room=e4e323176d378e9ddf98,t526wfwKqGS09pQMoy2aGg
-
-![image.png](attachment:70bafac5-c953-424f-9c82-f561cc8bfd6b:image.png)
-
