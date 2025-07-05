@@ -4,6 +4,8 @@
 - 최소한의 기능단위로 테스트 코드 작성하기
 - 최소한의 기능단위로 커밋 메세지 작성하기
 
+<br/>
+
 ## 개발 절차 (예시)
 ```
 1. Github issue 생성하기 
@@ -16,6 +18,8 @@
 8. dev로 merge
 9. feature/login 삭제
 ```
+
+<br/>
 
 ## 코드 스타일
 
@@ -30,11 +34,13 @@
 - Entity에는 @Data 어노테이션 사용하지 않기, DTO에는 사용해도 괜찮음
   - 참고링크: https://medium.com/mo-zza/data-%EC%96%B4%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%EB%90%98%EB%82%98-34d04fb23fea
 
+<br/>
 
 ## 패키지 Naming (예시)
-
-- config
+- redis
+- global
 - controller
+- security
 - dto
 - entity
 - repository
