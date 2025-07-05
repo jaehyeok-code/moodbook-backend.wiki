@@ -10,6 +10,7 @@
 
 - [API 스펙](https://example.com)
 - [ERD 정보](https://example.com)
+- [적용 기술](https://example.com)
 
 ## [💻 개발 블로그](https://github.com/moodbook-space/moodbook-backend/wiki)
 
