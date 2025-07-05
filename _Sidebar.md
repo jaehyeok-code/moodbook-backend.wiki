@@ -13,43 +13,7 @@
 - [적용 기술](https://example.com)
 - [개발 환경 구성](https://example.com)
 
-## [[💻 개발 블로그|💻-개발-블로그]
-
-<details>
-<summary>1주차 Tech Post</summary>
-<div markdown="1">
-
-- test
-
-</div>
-</details>
-
-<details>
-<summary>2주차 Tech Post</summary>
-<div markdown="1">
-
-- test
-
-</div>
-</details>
-
-<details>
-<summary>3주차 Tech Post</summary>
-<div markdown="1">
-
-- test
-
-</div>
-</details>
-
-<details>
-<summary>4주차 Tech Post</summary>
-<div markdown="1">
-
-- tets
-
-</div>
-</details>
+## [[💻 개발 블로그|💻-개발-블로그]]
 
 
 ## ⛹🏻 주간 스프린트
