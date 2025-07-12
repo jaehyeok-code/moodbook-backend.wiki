@@ -111,9 +111,19 @@ https://github.com/orgs/moodbook-space/repositories
 | location      | 자료 위치 (국내외 여부)                       |
 ```
 
-## 메인 서비스
+## 메인 서비스 및 진행내용 정리
 
-[https://www.notion.so/quiettcoding/2-226de3f7e3a8805cad96dbdccd496f7a](https://www.notion.so/2-226de3f7e3a8805cad96dbdccd496f7a?pvs=21)
+# MoodBook 프로젝트 - 팀원별 담당 기능 (표 형태)
+
+| 이름     | 담당 기능 |
+|----------|-----------|
+| **하민성** | **[프로젝트 총괄]**<br>- MoodBook 서비스 개발의 전반적인 지원<br><br>**[알라딘 Open API]**<br>- 알라딘 Open API 활용한 데이터 파싱 (대용량 데이터 제공, 중복 데이터 없음)<br>- Spring Batch 통한 데이터 처리 (1시간 단위 기준)<br><br>**[CI/CD 구축]**<br>- Docker, Jenkins 활용한 배포 자동화 파이프라인 구축<br><br>**[ElasticSearch]**<br>- 검색어 추천 관련 인덱스 생성 및 환경 구축<br><br>**[ELK 로깅]**<br>- 에러 및 기타 정보 내역 확인<br><br>**[예외 처리]**<br>- 각 서비스별 커스텀 예외 처리 로직 개발 |
+| **박상화** | **[메인페이지]**<br>- 메인페이지 디자인 + 기능 로직 담당<br><br>**[CI/CD 구축]**<br>- Github Actions 통한 프론트엔드 CI/CD 구축<br><br>**[MCP 서버 고정 감정 태그]**<br>- 카테고리별 조회 기능<br>- 자체 추천 서비스를 위한 MCP 서버 구축<br><br>**[감정 분석]**<br>- MongoDB 연동하여 책 줄거리 내용을 통한 감정 분석 기능 |
+| **김재혁** | **[독서모임]**<br>- Stomp JS 활용하여 채팅방 생성<br>- 권한 부여<br>- 공지사항<br>- 게시판<br>- 채팅방 검색<br>- 실시간 채팅<br><br>**[독후감]**<br>- 게시판 CRUD |
+| **김동현** | **[로그인, 회원가입]**<br>- 일반 로그인<br>- 이메일 인증<br>- 비밀번호 초기화 및 재등록<br>- 소셜로그인 (구글, 카카오)<br>- 레디스 캐싱 통한 refreshToken 관리 |
+| **정호종** | **[마이페이지]**<br>- 내가 클릭한 책에 대한 이력 조회<br>- AWS S3 활용한 프로필 이미지 관리 (나중에 도입)<br><br>**[OpenAI API 호출]**<br>- OpenAI 기반 검색 추천 (ChatGPT 활용할 필요 없이 해당 사이트에서 검색)<br>- Open API 활용한 데이터 파싱<br>- 리스트 형태로 출력 |
+| **김영민** | **[OpenAI API 호출]**<br>- OpenAI 기반 검색 추천 (ChatGPT 활용할 필요 없이 해당 사이트에서 검색)<br>- Open API 활용한 데이터 파싱<br>- 리스트 형태로 출력<br><br>**[관리자 페이지]**<br>- 회원 정보 관리<br>- 채팅방 관리<br>- 추천 리스트 관리<br>- 리뷰 태그 추출?!<br>- 책 추가/제거 |
+
 
 ## 공용 화이트보드 - Excaildraw
 
