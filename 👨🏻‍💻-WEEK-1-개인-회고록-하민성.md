@@ -12,3 +12,5 @@
 ## 🤔 Try: 도전할 부분
 - Spring Batch를 활용하여 알라딘 OpenAPI 데이터 주기적으로 호출할 수 있는 기능 개발
 - SSE를 활용한 실시간 알림 기능 개발
+- AWS 인프라 구축(EC2, ElasticCache)
+- Jenkins, ELK, Grafana, Prometheus 테스트
