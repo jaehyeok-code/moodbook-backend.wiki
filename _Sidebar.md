@@ -8,7 +8,7 @@
 
 ## 💾 개발 기록
 
-- [[📑 API 명세서|📑-API-명세서]]
+- [📑 API 명세서](https://documenter.getpostman.com/view/31353886/2sB34mhxma#8b0aed3b-14db-4dac-a541-a902374c5d2c)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [[⚙️ 적용 기술|⚙️-적용-기술]]
